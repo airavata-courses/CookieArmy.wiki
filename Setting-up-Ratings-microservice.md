@@ -2,10 +2,10 @@
 * Install Node.js and Express
 * Install MongoDB
 
-### Step1: Install Node.js and Express
+## Step1: Install Node.js and Express
 * https://nodejs.org/en/download/
 
-### Step2: Install MongoDB
+## Step2: Install MongoDB
 * https://docs.mongodb.com/manual/installation/
 
 ## Notes
