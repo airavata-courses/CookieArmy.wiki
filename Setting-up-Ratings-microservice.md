@@ -1,8 +1,13 @@
 ## Steps
-1. Install Node.js and Express
-2. Install mongodb
+* Install Node.js and Express
+* Install MongoDB
 
-Application can be started by running "node app" in the root directory
+### Step1: Install Node.js and Express
+* https://nodejs.org/en/download/
+
+### Step2: Install MongoDB
+* https://docs.mongodb.com/manual/installation/
 
 ## Notes
-1. A mongodb instance will need to be running when working with application
+* Application can be started by running "node app" in the root directory
+* A MongoDB instance will need to be running when working with application
