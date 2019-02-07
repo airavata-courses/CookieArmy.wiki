@@ -14,7 +14,7 @@
 `Passenger3` VARCHAR(45) NULL DEFAULT 'Available',
 `Contact Details` VARCHAR(45) NOT NULL,
 PRIMARY KEY (`ID`));
-4)	USE `offering1`;
+4)	USE `offering`;
 CREATE  OR REPLACE VIEW `offer_ride_view` AS 
 select Date,ID,name,source,destination,time,amount from offering_a_ride
 order by Date ASC;
