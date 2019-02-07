@@ -10,4 +10,4 @@
 
 ## Notes
 * Application can be started by running "node app" in the root directory
-* A MongoDB instance will need to be running when working with application
+* A MongoDB instance will need to be running when working with the microservice
