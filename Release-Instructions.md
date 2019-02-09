@@ -114,8 +114,9 @@ We require ionic and Node JS.
 go to the path of UI in cmd
 
 *  npm install
-*  npm install ionic
+*  npm install -g cordova ionic
 *  ionic serve
+
 
 It runs on localhost:8100. Currently this application has been designed for 5 inch Screens. After inspect in chrome, use toggle device toolbar select the device.
 
