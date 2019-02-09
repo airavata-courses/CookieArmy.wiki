@@ -16,11 +16,6 @@
       10 2019', 'Jainendra', 'Indianapolis', 'Bloomington', '21:30', '15', 'jainendrakumar10@gmail.com');
 
 
-### For Email service 
-First please download NodeJS .
-go to the path of  email service in cmd
-1)npm install
-2)node app.js
 
 ### For SGA-mysql-Final application
 Download Spring Tool Suite or from Eclipse Market place download Spring tools
