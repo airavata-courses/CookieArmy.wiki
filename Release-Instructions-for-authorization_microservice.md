@@ -14,7 +14,7 @@
 * virtualenv will make it possible to create individual environments to test the code.
 
 ## Step 5: Install virtualenvwrapper-win
-* Run Command: pip install virtualenvwrapper-win
+* Run Command: pip install virtualenvwrapper-win or pip install virtualenvwrapper for Mac
 * This will help you to manage multiple virtual environments.
 
 ## Step 6: In the command prompt go inside the cloned directory and make a virtual environment
