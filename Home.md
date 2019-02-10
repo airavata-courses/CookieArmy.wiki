@@ -6,7 +6,7 @@ Carpooling has become a practical, cheap and stress-free way to move around. Thi
 
 # Napkin Diagram:
 
-[[https://github.com/psethu/architecture_carpool/blob/master/napkin_v2.PNG]]
+[[https://github.com/psethu/architecture_carpool/blob/master/napkin.PNG]]
 
 # Architecture Diagram:
 
