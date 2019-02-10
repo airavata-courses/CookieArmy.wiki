@@ -54,7 +54,7 @@
 
  API CALLS:
 
-https://127.0.0.1:7998/registration
+POST : https://127.0.0.1:7998/registration
 
 {     
 “email”: “email of the user”,
@@ -63,7 +63,7 @@ https://127.0.0.1:7998/registration
 }
 
 
-https://127.0.0.1:7998/login
+POST: https://127.0.0.1:7998/login
 
 {     
 “email”: “email of the user”,
