@@ -48,8 +48,8 @@
 
  6: Run Flask APP inside your environment 
 * i.e. From inside (myflaskenv)E:\CookieArmy\authorization_microservice>
+* export FLASK_APP=run.py
 * set FLASK_APP=run.py
-* set FLASK_DEBUG=1
 * flask run --port=7998
 
  API CALLS:
