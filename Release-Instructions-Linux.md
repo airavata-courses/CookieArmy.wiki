@@ -1,14 +1,62 @@
-**Setup and Deploy Flask Microservice on Linux Environment** 
+### All Pre-requisites which required-
+**Installing MYSQL on Ubuntu**
 
+ 1) sudo apt update
+
+ 2) sudo apt install mysql-server
+
+ 3) sudo mysql
+
+ 4) ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+
+ 5) FLUSH PRIVILEGES;
+
+**Installing Java**<br>
+ You can install Java by-<br>
+
+    sudo apt update;
+    sudo apt install openjdk-8-jdk;
+    Just check java version to see if installation was fine
+    java -version;
+
+**Need to install Maven** <br>
+  Command-    sudo apt install maven;
+
+**Need to install Nodejs**
+ 1) sudo apt update;
+ 2) sudo apt install nodejs;
+ 3) sudo apt install npm;
+
+**Need to install Ionic and Angular
+ 1) sudo npm install -g @angular/cli;
+ 2) sudo npm install -g cordova ionic;
+
+**Trouble Shooting if required Official Pages-**
+1) Python - [Download](https://www.python.org/downloads/ ) ,
+
+   Add python to the PATH  which will allow you call it from command line
+2) Pip - Pip is already installed if you are using Python 2 >=2.7.9 or Python 3 >=3.4
+
+   Click for [Instructions](https://www.makeuseof.com/tag/install-pip-for-python/)
+
+3) MYSQL Download - 
+        a)  [Windows](https://dev.mysql.com/downloads/windows/installer/8.0.html) , [Instructions](https://dev.mysql.com/doc/refman/8.0/en/windows-installation.html)
+        b)  [MAC](https://dev.mysql.com/downloads/mysql/ ) , [Instructions](https://dev.mysql.com/doc/refman/5.6/en/osx-installation-pkg.html)
+
+4) Node.js - [Download](https://nodejs.org/en/download/) , [Instructions](https://www.taniarascia.com/how-to-install-and-use-node-js-and-npm-mac-and-windows/)
+
+### [Clone the development branch](https://github.com/airavata-courses/CookieArmy.git)
+     Command-  **git clone -b  "development" https://github.com/airavata-courses/CookieArmy.git**
+
+
+**Setup and Deploy Flask Microservice on Linux Environment** 
 Below steps tested on Ubuntu 18.04-amd-64-server.
 
 **STEP 1:** Deploy setupflask.sh file on Ubuntu OS present in Cookie Army repo in branch development and Assignment 1.<br/>Command:<br>
           ./setupflask.sh
 
 **STEP 2:** After deploying the above script a directory "environments" will be created.<br/>
-         Clone https://github.com/airavata-courses/CookieArmy.git   (from Assignment 1 branch) inside environments 
-         directory
-
+         
 **STEP 3:** Activate flask environment.<br/>Command:<br>
             source myflaskenv/bin/activate
 
@@ -22,33 +70,12 @@ Commands: <br>
 * set FLASK_DEBUG=1
 * flask run --port=7998
 
-**API CALLS:**
-
-POST : https://127.0.0.1:7998/registration
-{
-“email”: “email of the user”, “name”: “name of the user”, “password”: “password of the user” }
-
-POST: https://127.0.0.1:7998/login
-{
-“email”: “email of the user”, “password”: “password of the user” }
-
-
-**Installing MYSQL on Ubuntu**
-
-1)sudo apt update
-
-2)sudo apt install mysql-server
-
-3)sudo mysql
-
-4)ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
-
-5)FLUSH PRIVILEGES;
+**Running MYSQL Queries**
 
 if you wanna connect to mysql in general use the below line
 **sudo mysql -u root -p**
 
-**Please run the below Queries on MySQL Database.**
+Please run the below Queries on MySQL Database.
 1)  CREATE SCHEMA offering ;
 2)  use offering;
     CREATE TABLE offering.offering_a_ride ( ID INT NOT NULL AUTO_INCREMENT, DATE VARCHAR(45) NOT NULL, Name VARCHAR(45) 
@@ -68,36 +95,20 @@ if you wanna connect to mysql in general use the below line
 1)  The Folder name for this Service is -SGA-mysql-FINAL
 2)  You need to make a small change in application.properties file which is in SGA-mysql-FINAL/src/main/resources
 3)  spring.datasource.username=username and spring.datasource.password=password This is going to be your mysql username and password which is required for setting up the connection
-4)  We need Java to run the Application.<br>
-    You can install Java by-<br>
-    sudo apt update;<br>
-    sudo apt install openjdk-8-jdk;<br>
-    Just check java version to see if installation was fine<br>
-    java -version;
-
-5)  Need to install Maven <br>
-    sudo apt install maven;
-
-6)  Now in  SGA-mysql-FINAL folder run- mvn install <br>
+4)  Now in  SGA-mysql-FINAL folder run- mvn install <br>
     then go to target folder and run- <br>
     java -jar SGA-mysql-FINAL-0.0.1-SNAPSHOT.jar
 
 **For Email service**
 Folder name is -'EMAIL SERVICE' Go to the path of email service in cmd/terminal
 
-1) sudo apt update;
-2) sudo apt install nodejs;
-3) sudo apt install npm;
-4)  Now inside 'EMAIL SERVICE' foder run- <br>npm install
-5) node app.js
+1) Now inside 'EMAIL SERVICE' foder run- <br>npm install
+2) node app.js
 
 **For UI**
-
 Folder name is - 'Hybrid Mobile App' We require ionic and Node JS. go to the path of UI in cmd
 
 1) sudo npm install;
-2) sudo npm install -g @angular/cli;
-3) sudo npm install -g cordova ionic;
 4) sudo ionic serve;
 
 ### 
