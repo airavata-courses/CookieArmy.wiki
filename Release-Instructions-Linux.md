@@ -57,7 +57,7 @@ Below steps tested on Ubuntu 18.04-amd-64-server.
 
 **STEP 2:** After deploying the above script a directory "environments" will be created.<br/>
          
-**STEP 3:** Activate flask environment.<br/>Command:<br>
+**STEP 3:** Go inside environments directory and activate flask environment.<br/>Command:<br>
             source myflaskenv/bin/activate
 
 **Step 4:** Go to path:
