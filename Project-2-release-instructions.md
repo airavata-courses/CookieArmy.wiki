@@ -46,7 +46,7 @@ User Interface:Since this application is built primarily for mobile devices the 
 
 ### Testing
 * Jenkins Server:
-[Jenkins](http://149.165.171.27:8080/)
+[Jenkins](http://149.165.171.27:8080/)  <br>
 Username: read
 Password: read
 
