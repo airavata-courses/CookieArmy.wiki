@@ -36,6 +36,8 @@ User Interface:Since this application is built primarily for mobile devices the 
 
 ### [Assignment 1 Release Instructions Linux](https://github.com/airavata-courses/CookieArmy/wiki/Project-1-release-instructions-Linux)
 
+### [Assignment 2 Release Instructions](https://github.com/airavata-courses/CookieArmy/wiki/Project-2-release-instructions)
+
 
 
       
