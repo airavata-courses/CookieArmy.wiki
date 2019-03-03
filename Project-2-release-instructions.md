@@ -45,7 +45,16 @@ User Interface:Since this application is built primarily for mobile devices the 
 * UI enhancement
 
 ### Testing
-* Jenkins Server
+* Jenkins Server:
 [Jenkins](http://149.165.171.27:8080/)
+
+* Authorization Microservice:
+[Auth](http://149.165.170.252:7998/)
+
+* DB Microservice:
+[DB](http://149.165.157.87:8082/offering)
+
+* Email Microservice:
+[Email](http://149.165.170.87:3000/)
 
 
