@@ -63,7 +63,8 @@ Password: read <br>
 [Email](http://149.165.170.87:3000/)
 
 * Application:
-[App](http://149.165.168.54:8100/home)
+[App](http://149.165.168.54:8100/home)  <br>
+This being a mobile application, please use a mobile/cellphone device screen layout in your respective browser to test.
 
 ### Tasks description and Steps for testing:
 * The environment was setup on IU Jetstream OpenStack cloud environment with creation of network, security groups and instances. 
@@ -82,7 +83,8 @@ Password: read <br>
 [[https://github.com/airavata-courses/CookieArmy/blob/api/imgdoc/consul.JPG]]
 
 
-* Some UI enhancements are made in comparison to previous milestone.
+* Some UI enhancements are made in comparison to previous milestone. Since it is a mobile application please use a mobile
+device mode in your respective browser to test.
 
 ### Challenges faced:
 * Consul service integration and configuration.
