@@ -77,6 +77,11 @@ Password: read <br>
 [[https://github.com/airavata-courses/CookieArmy/blob/api/imgdoc/jenkinsCICD.JPG]]
 
 
+* For service discovery we have used Consul which provides service registry, health checks and DNS and HTTP interfaces which enable services to be discovered. We have provided service discovery for 3 instances of DB microservice.
+
+[[https://github.com/airavata-courses/CookieArmy/blob/api/imgdoc/consul.JPG]]
+
+
 
 
 
