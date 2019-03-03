@@ -70,6 +70,12 @@ Password: read <br>
 
 * For continuous integration and continuous delivery we have used Jenkins. Respective services have their own jobs which are connected via a Jenkins Pipeline. A deployment script has been created for each service so that when a build is triggered, the script automates the entire deployment process. Once a commit is triggered in “development” branch the jobs are build and the application goes live. 
 
+* Jenkins Pipeline:
+[[https://github.com/airavata-courses/CookieArmy/blob/api/imgdoc/jenkinspipeline.JPG]]
+
+
+[[https://github.com/airavata-courses/CookieArmy/blob/api/imgdoc/jenkinsCICD.JPG]]
+
 
 
 
