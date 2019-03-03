@@ -65,7 +65,7 @@ Password: read <br>
 * Application:
 [App](http://149.165.168.54:8100/home)
 
-### Tasks description:
+### Tasks description and Steps for testing:
 * The environment was setup on IU Jetstream OpenStack cloud environment with creation of network, security groups and instances. 
 
 * For continuous integration and continuous delivery we have used Jenkins. Respective services have their own jobs which are connected via a Jenkins Pipeline. A deployment script has been created for each service so that when a build is triggered, the script automates the entire deployment process. Once a commit is triggered in “development” branch the jobs are build and the application goes live. To test the CI/CD a test commit can be made in the "development" branch.
