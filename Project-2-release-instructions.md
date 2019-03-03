@@ -57,4 +57,7 @@ User Interface:Since this application is built primarily for mobile devices the 
 * Email Microservice:
 [Email](http://149.165.170.87:3000/)
 
+* Application:
+[App](http://149.165.168.54:8100/home)
+
 
