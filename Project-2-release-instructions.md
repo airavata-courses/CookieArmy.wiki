@@ -82,6 +82,13 @@ Password: read <br>
 [[https://github.com/airavata-courses/CookieArmy/blob/api/imgdoc/consul.JPG]]
 
 
+* Some UI enhancements are made in comparison to previous milestone.
+
+### Challenges faced:
+* Consul service integration and configuration.
+* Jenkins pipeline configuration. 
+
+
 
 
 
