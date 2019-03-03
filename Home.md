@@ -12,3 +12,24 @@ Carpooling has become a practical, cheap and stress-free way to move around. Thi
 
 [[https://github.com/jkumar10/architecture_carpool/blob/master/architecture.JPG]]
 
+
+# Revised Architecture Diagram:
+
+[[https://github.com/jkumar10/architecture_carpool/blob/master/revised_arc.JPG]]
+
+
+## Service Description
+
+### Authorization microservice:
+Authorization microservice written in Python Flask provides user registration and authentication via Json Web Token (JWT). The user information is encrypted and stored in SQLite database along with JWT tokens. 
+
+### DB microservice: 
+Developed in Java Spring Boot this microservice provides functionality for the user to view and book the available rides based on from and to destination. If the ride is not available, the user can also post his/her travel request.
+
+### Email microservice:
+Developed in Node JS this microservice’s functionality is to give email confirmation to the rider if the ride is booked.
+User Interface:Since this application is built primarily for mobile devices the user interface is developed in Ionic which is a mobile app framework.   
+
+      
+
+
