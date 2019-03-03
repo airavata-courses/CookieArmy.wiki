@@ -20,7 +20,7 @@ Carpooling has become a practical, cheap and stress-free way to move around. Thi
 [[https://github.com/jkumar10/architecture_carpool/blob/master/revised_arc.JPG]]
 
 
-## Service Description
+## Service Description:
 
 ### Authorization microservice:
 Authorization microservice written in Python Flask provides user registration and authentication via Json Web Token (JWT). The user information is encrypted and stored in SQLite database along with JWT tokens. 
@@ -32,19 +32,19 @@ Developed in Java Spring Boot this microservice provides functionality for the u
 Developed in Node JS this microservice’s functionality is to give email confirmation to the rider if the ride is booked.
 User Interface:Since this application is built primarily for mobile devices the user interface is developed in Ionic which is a mobile app framework. 
 
-### Main Goals 
+### Main Goals:
 * Implement continuous integration and deployment (CI/CD) using Jenkins.
 * Deploy microservices on JetStream Virtual Machines
 * Service Discovery using Consul
 * UI enhancement
 
-### Tasks Completed
+### Tasks Completed:
 * CI/CD using Jenkins
 * Deployment on JetStream VMs
 * Service Discovery
 * UI enhancement
 
-### Testing
+### Testing:
 * Jenkins Server:
 [Jenkins](http://149.165.171.27:8080/)  <br>
 Username: read <br>
