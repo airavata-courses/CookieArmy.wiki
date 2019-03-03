@@ -32,7 +32,7 @@ Developed in Java Spring Boot this microservice provides functionality for the u
 Developed in Node JS this microservice’s functionality is to give email confirmation to the rider if the ride is booked.
 User Interface:Since this application is built primarily for mobile devices the user interface is developed in Ionic which is a mobile app framework.   
 
-[Assignment 1 Release Instructions Windows](https://github.com/airavata-courses/CookieArmy/wiki/Project-1-release-instructions-windows)
+### [Assignment 1 Release Instructions Windows](https://github.com/airavata-courses/CookieArmy/wiki/Project-1-release-instructions-windows)
 
 ### [Assignment 1 Release Instructions Linux](https://github.com/airavata-courses/CookieArmy/wiki/Project-1-release-instructions-Linux)
 
