@@ -48,6 +48,9 @@ User Interface:Since this application is built primarily for mobile devices the 
 * Jenkins Server:
 [Jenkins](http://149.165.171.27:8080/)
 
+* Consul for DB Servers: 
+[Consul](http://149.165.171.27:8500/)
+
 * Authorization Microservice:
 [Auth](http://149.165.170.252:7998/)
 
@@ -59,5 +62,7 @@ User Interface:Since this application is built primarily for mobile devices the 
 
 * Application:
 [App](http://149.165.168.54:8100/home)
+
+
 
 
