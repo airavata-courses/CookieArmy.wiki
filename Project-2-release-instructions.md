@@ -91,11 +91,11 @@ device mode in your respective browser to test.
 * Jenkins pipeline configuration. 
 * Opening of Ports.
 * Setting up local DNS.
-* When the IP Address Changes of Servers.
+* Floating/Changing IP Address Changes of Servers.
 * Naming Convention of the Servers.
 * Faced issues with choosing Service Discovery.
 * Architecture issue realizing the Design Flaws and making improvements.
-* How documentation can make your life easy or Hard.
+* Insufficient Documentation
 
 
 
