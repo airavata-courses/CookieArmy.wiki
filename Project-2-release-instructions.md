@@ -96,8 +96,7 @@ device mode in your respective browser to test.
 * Faced issues with choosing Service Discovery.
 * Architecture issue realizing the Design Flaws and making improvements.
 * Insufficient Documentation
-
-
+* Current decisions on incorporation of Zookeeper, Curator
 
 
 
