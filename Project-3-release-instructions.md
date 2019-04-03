@@ -66,9 +66,9 @@ ssh ubuntu@149.165.170.252 <br>
 
 * Email service: 
 ssh ubuntu@149.165.157.145 <br> <br>
-* And so on and so forth for other instances as well. <br>
+* And so on and so forth for other instances. <br>
 Then you can try running your docker commands, e.g. sudo docker service ls <br>
-And so on for other services as well. <br>
+for other services as well. <br>
 
 Thanks, <br>
 Team CookieArmy
