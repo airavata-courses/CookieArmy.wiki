@@ -43,6 +43,7 @@
 
 ## Challenges Faced
 * Understanding subnet configuration in Docker swarm for load balancing was time consuming and challenging.
+* Making the containers communicate with each other in a particular docker swarm cluster so that only any IP could be used to access the particular service
 * Solving distributed database synchronization issue for MySQL database required configuration using Galera cluster which was challenging.
 * Port configurations in Docker Compose stack file.
 * There were issues while testing microservices with JMeter. Initially the services were not performing well with error percentage as high as 40% due to incorrect load balancing configuration.
