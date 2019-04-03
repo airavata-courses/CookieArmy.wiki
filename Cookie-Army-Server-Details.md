@@ -3,7 +3,7 @@
 | 149.165.170.25 | Authentication Service 1 |http://149.165.170.252:7998/ |
 | 149.165.171.20 | Authentication Service 2 |http://149.165.171.20:7998/ |
 | 149.165.169.70 | Authentication Service 3 |http://149.165.169.70:7998/ |
-| 149.165.170.87 |Email 1 |http://149.165.170.87:3000/ |
+| Deleted Server|Email 1 |Deleted Server|
 | 149.165.157.145|Email 2|http://149.165.157.145:3000/ |
 | 149.165.169.83 |Email 3 |http://149.165.169.83:3000/ |
 | 149.165.157.87 |	DB Service 1 |http://149.165.157.87:8082/offering |
