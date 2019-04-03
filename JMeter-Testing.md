@@ -22,3 +22,14 @@ Throughput at 0% error rate: 45.0 per second <br>
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/Summary1.6K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/Graph1.6K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/Summary1.7K.JPG]]
+
+### JMeter Test on Auth Microservice:
+
+Maximum Number of Threads passed: 1300 <br>
+Ramp-up period: 1 second <br>
+Email Microservice did not break at 1300 samples. Error of 0.30% was observed at a load of 1380 samples while 0.70% at completed load of 1500 samples. <br>
+Throughput at 0% error rate: 59.5.0 per second <br>
+<br>
+[[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Cmd.JPG]]
+[[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Summary1.3K.JPG]]
+[[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Graph1.3K.JPG]]
