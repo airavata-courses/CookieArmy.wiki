@@ -19,6 +19,9 @@ Carpooling has become a practical, cheap and stress-free way to move around. Thi
 
 [[https://github.com/jkumar10/architecture_carpool/blob/master/revised_arc.JPG]]
 
+# Revised Architecture Diagram v2:
+
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/P3Arch.jpeg)
 
 ## Service Description
 
