@@ -12,6 +12,8 @@ Test Scripts: https://github.com/airavata-courses/CookieArmy/tree/TestOps/DB_Tes
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/DB_Test/screenshots/Test1K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/DB_Test/screenshots/Summary1.5K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/DB_Test/screenshots/Graph1.5K.JPG]]
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/DB_Test/screenshots/Latency.JPG)
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/DB_Test/screenshots/Response%20Time.JPG)
 <br>
 <br>
 ### JMeter Test on Email Microservice:
