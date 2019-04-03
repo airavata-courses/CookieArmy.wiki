@@ -53,6 +53,7 @@
 * Implement Chaos Monkey for testing the microservices.
 * Add additional microservice as a feature.
 * Implement Kubernetes and benchmark it with Docker Swarm to compare the effectiveness in terms of performance and load balancing.
+* Data replication for authorization microservice.
 
 ## For peer evaluation of Docker and Swarm clusters
 We can add your public key to our master instance i.e. ubuntu@149.165.171.27 <br>
