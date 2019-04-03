@@ -1,6 +1,6 @@
 ## Revised Architecture Diagram
 
-[[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/P3Arch.jpeg]]
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/P3Arch.jpeg)
 
 ## Tasks Accomplished
 
