@@ -21,3 +21,14 @@
 
 ## Testing using JMeter
 [Test Results](https://github.com/airavata-courses/CookieArmy/wiki/JMeter-Testing)
+
+## Challenges Faced
+* Understanding subnet configuration in Docker swarm for load balancing was time consuming and challenging.
+* Solving distributed database synchronization issue for MySQL database required configuration using Galera cluster which was challenging.
+* Port configurations in Docker Compose stack file.
+* There were issues while testing microservices with JMeter. Initially the services were not performing well with error percentage as high as 40% due to incorrect load balancing configuration.
+
+## Future Scope
+* Implement Chaos Monkey for testing the microservices.
+* Add additional microservice as a feature.
+* Implement Kubernetes and benchmark it with Docker Swarm to compare the effectiveness in terms of performance and load balancing.
