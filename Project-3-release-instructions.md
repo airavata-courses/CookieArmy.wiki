@@ -53,3 +53,22 @@
 * Implement Chaos Monkey for testing the microservices.
 * Add additional microservice as a feature.
 * Implement Kubernetes and benchmark it with Docker Swarm to compare the effectiveness in terms of performance and load balancing.
+
+## For peer evaluation of Docker and Swarm clusters
+We can add your public key to our master instance i.e. ubuntu@149.165.171.27 <br>
+Once you have logged into ubuntu@149.165.171.27 from this machine you can log into other machines by commands:<br>
+
+* DB service: 
+ssh ubuntu@149.165.157.87 <br>
+
+* Auth service: 
+ssh ubuntu@149.165.170.252 <br>
+
+* Email service: 
+ssh ubuntu@149.165.157.145 <br> <br>
+* And so on and so forth for other instances as well. <br>
+* Then you can try running your docker commands, e.g. sudo docker service ls <br>
+* And so on for other services as well. <br>
+
+Thanks, <br>
+Team CookieArmy
