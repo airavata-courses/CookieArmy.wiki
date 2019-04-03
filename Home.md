@@ -38,6 +38,8 @@ User Interface:Since this application is built primarily for mobile devices the 
 
 ### [Assignment 2 Release Instructions](https://github.com/airavata-courses/CookieArmy/wiki/Project-2-release-instructions)
 
+### [Assignment 3 Release Instructions](https://github.com/airavata-courses/CookieArmy/wiki/Project-3-release-instructions)
+
 
 
       
