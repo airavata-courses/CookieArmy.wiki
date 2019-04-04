@@ -35,7 +35,7 @@ Test Scripts: https://github.com/airavata-courses/CookieArmy/tree/TestOps/Email_
 
 Maximum Number of Threads passed: 1300 <br>
 Ramp-up period: 1 second <br>
-Email Microservice did not break at 1300 samples. Error of 0.30% was observed at a load of 1380 samples while 0.70% at completed load of 1500 samples. <br>
+Auth Microservice did not break at 1300 samples. Error of 0.30% was observed at a load of 1380 samples while 0.70% at completed load of 1500 samples. <br>
 Throughput at 0% error rate: 59.5.0 per second <br>
 Test Scripts: https://github.com/airavata-courses/CookieArmy/tree/TestOps/Auth_Test/JMeter
 <br>
@@ -44,3 +44,8 @@ Test Scripts: https://github.com/airavata-courses/CookieArmy/tree/TestOps/Auth_T
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Summary1.3K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Graph1.3K.JPG]]
 ![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/RTime.JPG)
+<br>
+<br>
+As we can see from the above test results all our microservices are able to take near about 1500-2000 thread dumps in a ramp up period of 1 second without giving significant error rate. The best performing microservice is EMail microservice as it is a stateless microservice i.e. all instances of the microservice is completely isolated without maintaining any data dependency or synchronization between the different replicas of email service. In the other two microservices there is a data dependency among them in the form of relational database management system which doesn't scale up very well and affects data latency and throughput values. 
+<br>
+One way to improve our load results would be to setup read replicas (slaves), or even multi-master replication (read and writes possible from several DB instances which ultimately sync). Another architectural change would be using distributed key value store which can have lot of nodes which synchronize among themselves e.g. Hazelcast. Another to efficient load balance would be to use secondary load-balancer like HAProxy.
