@@ -43,3 +43,4 @@ Test Scripts: https://github.com/airavata-courses/CookieArmy/tree/TestOps/Auth_T
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Cmd.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Summary1.3K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/Graph1.3K.JPG]]
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/RTime.JPG)
