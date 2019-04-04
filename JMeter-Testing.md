@@ -29,7 +29,8 @@ Test Scripts: https://github.com/airavata-courses/CookieArmy/tree/TestOps/Email_
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/Summary1.6K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/Graph1.6K.JPG]]
 [[https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/Summary1.7K.JPG]]
-
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/RSummary.JPG)
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Email_Test/Screenshots/Throughput.JPG)
 ### JMeter Test on Auth Microservice:
 
 Maximum Number of Threads passed: 1300 <br>
