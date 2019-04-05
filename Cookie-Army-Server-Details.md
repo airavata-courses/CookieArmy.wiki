@@ -12,6 +12,8 @@
 | 149.165.168.54 | User Interface | http://149.165.168.54:8100/ |
 | 149.165.171.27 | Jenkins | http://149.165.171.27:8080 |
 | 149.165.171.27 | Consul Services | http://149.165.171.27:8500/ui/us-central/services |CONSUL Services|
+|149.165.157.145|DB 2 Service -1 |http://149.165.157.145:8082/request|
+|149.165.169.83|DB 2 Service -2 |http://149.165.169.83:8082/request
 
 
 
