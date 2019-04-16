@@ -63,7 +63,7 @@ We can add your public key to our master instance i.e. ubuntu@149.165.171.139 <b
 Once you have logged into ubuntu@149.165.171.139 from this machine you can log into other machines by commands:<br>
 
 * DB service: 
-ssh ubuntu@149.165.156.229 <br>
+ssh ubuntu@149.165.171.155 <br>
 
 * Auth service: 
 ssh ubuntu@149.165.156.229 <br>
