@@ -34,6 +34,10 @@
 | 149.165.156.229 | Authentication Service 1 |http://149.165.156.229:7998/ |
 | 149.165.171.157 | Authentication Service 2 |http://149.165.171.157:7998/ |
 | 149.165.170.92 | Authentication Service 3 |http://149.165.170.92:7998/ |
+| 149.165.156.229 | DB Service 2.1 |http://149.165.156.229:8082/request |
+| 149.165.171.157 | DB Service 2.2 |http://149.165.171.157:8082/request |
+| 149.165.170.92 | DB Service 2.3 |http://149.165.170.92:8082/request |
+
 | 149.165.156.229 | User Interface | http://149.165.156.229:8100/ |
 | 149.165.171.139 | Jenkins | http://149.165.171.139:8080 |
 
