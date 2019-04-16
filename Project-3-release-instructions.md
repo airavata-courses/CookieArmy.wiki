@@ -25,18 +25,18 @@
 
 | IP Address     | Service       | Link  |
 | -------------  |:-------------:| -----:|
-|Deleted|Email 1 |Deleted|
-| 149.165.157.145|Email 2|http://149.165.157.145:3000/ |
-| 149.165.169.83 |Email 3 |http://149.165.169.83:3000/ |
-| 149.165.157.87 |	DB Service 1 |http://149.165.157.87:8082/offering |
-| 149.165.171.52 |	DB Service 2 |http://149.165.171.52:8082/offering |
-| 149.165.170.236 |	DB Service 3 |http://149.165.170.236:8082/offering |
-| 149.165.170.25 | Authentication Service 1 |http://149.165.170.252:7998/ |
-| 149.165.171.20 | Authentication Service 2 |http://149.165.171.20:7998/ |
-| 149.165.169.70 | Authentication Service 3 |http://149.165.169.70:7998/ |
-| 149.165.168.54 | User Interface | http://149.165.168.54:8100/ |
-| 149.165.171.27 | Jenkins | http://149.165.171.27:8080 |
-| 149.165.171.27 | Consul Services | http://149.165.171.27:8500/ui/us-central/services |CONSUL Services|
+|Deleted|Email 1 |http://149.165.156.229:3000/|
+| 149.165.157.145|Email 2|http://149.165.171.157:3000/ |
+| 149.165.169.83 |Email 3 |http://149.165.170.92:3000/ |
+| 149.165.157.87 |	DB Service 1 |http://149.165.171.155:8082/offering |
+| 149.165.171.52 |	DB Service 2 |http://149.165.171.134:8082/offering |
+| 149.165.170.236 |	DB Service 3 |http://149.165.171.111:8082/offering |
+| 149.165.170.25 | Authentication Service 1 |http://149.165.156.229:7998/ |
+| 149.165.171.20 | Authentication Service 2 |http://149.165.171.157:7998/ |
+| 149.165.169.70 | Authentication Service 3 |http://149.165.170.92:7998/ |
+| 149.165.168.54 | User Interface | http://149.165.156.229:8100/ |
+| 149.165.171.27 | Jenkins | http://149.165.171.139:8080 |
+
 
 
 ## Testing using JMeter
@@ -56,17 +56,17 @@
 * Data replication for authorization microservice.
 
 ## For peer evaluation of Docker and Swarm clusters
-We can add your public key to our master instance i.e. ubuntu@149.165.171.27 <br>
-Once you have logged into ubuntu@149.165.171.27 from this machine you can log into other machines by commands:<br>
+We can add your public key to our master instance i.e. ubuntu@149.165.171.139 <br>
+Once you have logged into ubuntu@149.165.171.139 from this machine you can log into other machines by commands:<br>
 
 * DB service: 
-ssh ubuntu@149.165.157.87 <br>
+ssh ubuntu@149.165.156.229 <br>
 
 * Auth service: 
-ssh ubuntu@149.165.170.252 <br>
+ssh ubuntu@149.165.156.229 <br>
 
 * Email service: 
-ssh ubuntu@149.165.157.145 <br> <br>
+ssh ubuntu@149.165.156.229 <br> <br>
 * And so on and so forth for other instances. <br>
 Then you can try running your docker commands, e.g. sudo docker service ls <br>
 for other services as well. <br>
