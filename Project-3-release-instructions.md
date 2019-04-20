@@ -58,21 +58,3 @@
 * Implement Kubernetes and benchmark it with Docker Swarm to compare the effectiveness in terms of performance and load balancing.
 * Data replication for authorization microservice.
 
-## For peer evaluation of Docker and Swarm clusters
-We can add your public key to our master instance i.e. ubuntu@149.165.171.139 <br>
-Once you have logged into ubuntu@149.165.171.139 from this machine you can log into other machines by commands:<br>
-
-* DB service: 
-ssh ubuntu@149.165.171.155 <br>
-
-* Auth service: 
-ssh ubuntu@149.165.156.229 <br>
-
-* Email service: 
-ssh ubuntu@149.165.156.229 <br> <br>
-* And so on and so forth for other instances. <br>
-Then you can try running your docker commands, e.g. sudo docker service ls <br>
-for other services as well. <br>
-
-Thanks, <br>
-Team CookieArmy
