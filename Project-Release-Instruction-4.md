@@ -1,3 +1,7 @@
+### Release 4 architecture diagram
+
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/a4.JPG)
+
 ## Tasks Accomplished
 
 * Implemented Open ID
