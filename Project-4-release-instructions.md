@@ -4,21 +4,35 @@
 
 ## Tasks Accomplished
 
-* Implemented Open ID
-* Implemented Load balancing for intra-network cluster communication TACC and IU
-* Implemented Blue Green Deployment 
-* UI improvements-implemented all the issues which were previously raised.
+* Implemented OpenID for Authentication
+* Implemented Load balancing  TACC and IU using HaProxy
+* Implemented Blue Green Deployment for UI of both IU and TACC 
 * Implemented separate Jenkins for IU and TACC servers for CI/CD  availability
+* UI improvements-implemented all the issues which were previously raised.
+
 
 ## UI Details
 
 | Service       | Link  |
 |:-------------:| -----:|
 |MAIN UI |http://149.165.168.117:80|
+|MAIN UI Stats|http://149.165.168.117/haproxy?stats|
 |IU UI|http://149.165.171.121:8100/ |
 |TACC IU |http://129.114.104.73:8100/  |
 |TACC BLUE IU |http://129.114.104.73:8300/|
 |TACC GREEN IU |http://129.114.104.73:8200/|
+|IU Jenkins|http://149.165.170.196:8080/|
+|TACC Jenkins|http://129.114.104.159:8080|
+
+## Setting up of  HAProxy 
+
+We have set up an HAProxy between IU UI and TACC UI.
+This UI will be given to the end client.
+
+## Setting up of Blue Green Deployment
+
+We have setup  Blue Green for UI on both the environments. We have created separate branches in Github and separate jobs in Jenkins for both UI and TACC. At any point of time, 2 versions of each microservice are deployed on the server to ensure that if the newer update is working fine and if everything is tested then traffic will be routed to this newer version. To switch to this newer service we are making use of docker HAProxy service where we will update the image to point to the newer version with zero downtime.
+
 
 ## BLUE GREEN IMPLEMENTATION TESTING
 
