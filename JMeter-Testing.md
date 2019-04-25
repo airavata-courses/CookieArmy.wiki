@@ -46,6 +46,9 @@ Test Scripts: https://github.com/airavata-courses/CookieArmy/tree/TestOps/Auth_T
 ![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/RTime.JPG)
 <br>
 <br>
+## Overall Test results
+<br>
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/J_table.JPG)
 As we can see from the above test results all our microservices are able to take near about 1500-2000 thread dumps in a ramp up period of 1 second without giving significant error rate. The best performing microservice is EMail microservice as it is a stateless microservice i.e. all instances of the microservice is completely isolated without maintaining any data dependency or synchronization between the different replicas of email service. In the other two microservices there is a data dependency among them in the form of relational database management system which doesn't scale up very well and affects data latency and throughput values. 
 <br>
 One way to improve our load results would be to setup read replicas (slaves), or even multi-master replication (read and writes possible from several DB instances which ultimately sync). Another architectural change would be using distributed key value store which can have lot of nodes which synchronize among themselves e.g. Hazelcast or to use secondary load-balancer like HAProxy.
