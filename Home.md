@@ -8,24 +8,24 @@ Carpooling has become a practical, cheap and stress-free way to move around. Thi
 
 [[https://github.com/psethu/architecture_carpool/blob/master/napkin.png]]
 
-# Architecture Diagram:
+# Architecture Diagram v1:
 
 [[https://github.com/jkumar10/architecture_carpool/blob/master/architecture.JPG]]
 
 
 
 
-# Revised Architecture Diagram:
+# Revised Architecture Diagram v2:
 
 [[https://github.com/jkumar10/architecture_carpool/blob/master/revised_arc.JPG]]
 
-# Revised Architecture Diagram v2:
+# Revised Architecture Diagram v3:
 
 ![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/P3Arch.jpeg)
 
-# Revised Architecture Diagram v3 Final:
+# Revised Architecture Diagram v4 Final:
 
-![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/a4.JPG)
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/a4arch.JPG)
 
 ## Service Description
 
@@ -46,6 +46,8 @@ User Interface:Since this application is built primarily for mobile devices the 
 ### [Assignment 2 Release Instructions](https://github.com/airavata-courses/CookieArmy/wiki/Project-2-release-instructions)
 
 ### [Assignment 3 Release Instructions](https://github.com/airavata-courses/CookieArmy/wiki/Project-3-release-instructions)
+
+### [Assignment 4 Release Instructions](https://github.com/airavata-courses/CookieArmy/wiki/Project-4-release-instructions)
 
 
 
