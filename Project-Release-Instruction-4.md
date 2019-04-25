@@ -5,9 +5,11 @@
 ## Tasks Accomplished
 
 * Implemented Open ID
-* Implemented Load balancing between TACC and IU
+* Implemented Load balancing for intra-network cluster communication TACC and IU
 * Implemented Blue Green Deployment 
-* UI improvements-implemented all the issues
+* UI improvements-implemented all the issues which were previously raised.
+* Implemented separate Jenkins for IU and TACC servers for CI/CD  availability
+
 ## UI Details
 
 | Service       | Link  |
