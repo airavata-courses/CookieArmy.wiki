@@ -23,6 +23,10 @@ Carpooling has become a practical, cheap and stress-free way to move around. Thi
 
 ![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/P3Arch.jpeg)
 
+# Revised Architecture Diagram v3 Final:
+
+![](https://github.com/airavata-courses/CookieArmy/blob/TestOps/Auth_Test/screenshots/a4.JPG)
+
 ## Service Description
 
 ### Authorization microservice:
