@@ -65,10 +65,142 @@ For example-
 check the httping status running to find  disruptions if any  
 once again check the TACC IU ui if the update has been done 
 
-TACC IU BLUE UI
+
+All IP address
+
+For checking Fault tolerance
+
+IU Services
+
+EMAIL
+
+http://149.165.171.121:3000/
+
+http://149.165.170.128:3000/
+
+http://149.165.156.109:3000/
+
+http://149.165.169.156:3000/
+
+http://149.165.171.36:3000/
+
+DB1
+
+http://149.165.171.121:8082/offering/
+
+http://149.165.171.121:8082/offering/
+
+http://149.165.170.128:8082/offering/
+
+http://149.165.156.109:8082/offering/
+
+http://149.165.169.156:8082/offering/
+
+http://149.165.171.36:8082/offering/
+
+DB2
+
+http://149.165.171.121:8083/request
+
+http://149.165.170.128:8083/request
+
+http://149.165.156.109:8083/request
+
+http://149.165.169.156:8083/request
+
+http://149.165.171.36:8083/request
+
+Auth
+
+http://149.165.171.121:7998/
+
+http://149.165.170.128:7998/
+
+http://149.165.156.109:7998/
+
+http://149.165.169.156:7998/
+
+http://149.165.171.36:7998/
+
+API Gateway
+
+http://149.165.171.121:5000/
+
+http://149.165.170.128:5000/
+
+http://149.165.156.109:5000/
+
+http://149.165.169.156:5000/
+
+http://149.165.171.36:5000/
 
 
-TACC IU GREEN UI
+TACC Services
+
+
+EMAIL
+
+http://129.114.104.73:3000/
+
+http://129.114.16.139:3000/
+
+http://129.114.16.156:3000/
+
+http://129.114.16.129:3000/
+
+http://129.114.16.161:3000/
+
+
+DB1
+
+http://129.114.104.73:8082/offering/
+
+http://129.114.16.139:8082/offering/
+
+http://129.114.16.156:8082/offering/
+
+http://129.114.16.129:8082/offering/
+
+http://129.114.16.161:8082/offering/
+
+
+Db2
+
+http://129.114.104.73:8083/request
+
+http://129.114.16.139:8083/request
+
+http://129.114.16.156:8083/request
+
+http://129.114.16.129:8083/request
+
+http://129.114.16.161:8083/request
+
+
+Auth
+
+http://129.114.104.73:7998/
+
+http://129.114.16.139:7998/
+
+http://129.114.16.156:7998/
+
+http://129.114.16.129:7998/
+
+http://129.114.16.161:7998/
+
+
+API Gateway
+
+http://129.114.104.73:5000/
+
+http://129.114.16.139:5000/
+
+http://129.114.16.156:5000/
+
+http://129.114.16.129:5000/
+
+http://129.114.16.161:5000/
 
 
 
